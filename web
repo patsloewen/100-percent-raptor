@@ -480,3 +480,6 @@ input:focus-visible {
   .btn:active { transform: none; }
 }
 
+git add web
+git commit -m "Add static site"
+git push
