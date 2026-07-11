@@ -1,0 +1,32 @@
+:root {
+  color-scheme: dark;
+  font-family: Archivo, Arial, sans-serif;
+  background: #07131d;
+  color: #f4f7fb;
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(180deg, #07131d 0%, #0e2434 100%);
+  min-height: 100vh;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+}
+
+.navlink {
+  color: #f4f7fb;
+  text-decoration: none;
+  margin-left: 1rem;
+}
